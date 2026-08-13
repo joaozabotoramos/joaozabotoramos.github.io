@@ -1,0 +1,35 @@
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+h2{
+    text-align: center;
+    color: khaki;
+    background-color: black;
+    width: 256px;
+}
+
+h3{
+   font-family: Saira Stencil;
+}
+
+body{
+    background-color: darkkhaki;
+}
+
+p{
+    font-family: monospace;
+}
+
+li{
+    font-family: monospace;
+}
+
+.banner{
+    width: 50%;
+    border: 5px;
+    background-color: khaki;
+    border: 2px solid black;
+    opacity: 1;
+}
